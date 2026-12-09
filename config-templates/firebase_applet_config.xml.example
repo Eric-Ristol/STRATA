@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <!-- Use "(default)" for the standard Firestore database, or your named database ID -->
+    <string name="firestore_database_id" translatable="false">(default)</string>
+    <!-- Android reCAPTCHA Enterprise site key configured in Firebase App Check -->
+    <string name="recaptcha_site_key" translatable="false">YOUR_RECAPTCHA_ENTERPRISE_SITE_KEY</string>
+</resources>

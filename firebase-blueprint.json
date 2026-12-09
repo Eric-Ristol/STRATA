@@ -1,0 +1,208 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User biometric stats, Mifflin-St Jeor metabolic configuration, daily step goal, and macro split percentages.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID matching the document ID." },
+        "weightKg": { "type": "number", "description": "Baseline body weight in kilograms." },
+        "heightCm": { "type": "number", "description": "Height in centimeters." },
+        "age": { "type": "integer", "description": "Age in years." },
+        "gender": { "type": "string", "enum": ["MAN", "WOMAN"] },
+        "activityLevel": { "type": "string", "enum": ["SEDENTARY", "LIGHT", "MODERATE", "VERY_ACTIVE", "EXTRA_ACTIVE"] },
+        "goal": { "type": "string", "enum": ["LOSE_FAT", "MAINTAIN", "GAIN_MUSCLE"] },
+        "aggressiveness": { "type": "string", "enum": ["LIGHT", "MODERATE", "AGGRESSIVE"] },
+        "dailyStepGoal": { "type": "integer", "description": "Daily target step count for compliance." },
+        "proteinPct": { "type": "integer", "description": "Protein calorie percentage target." },
+        "carbsPct": { "type": "integer", "description": "Carbohydrate calorie percentage target." },
+        "fatPct": { "type": "integer", "description": "Fat calorie percentage target." },
+        "seededInitialData": { "type": "boolean", "description": "Whether initial spreadsheet profile and Week 1 data have been seeded." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "weightKg",
+        "heightCm",
+        "age",
+        "gender",
+        "activityLevel",
+        "goal",
+        "aggressiveness",
+        "dailyStepGoal",
+        "proteinPct",
+        "carbsPct",
+        "fatPct",
+        "seededInitialData",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DailyLog": {
+      "title": "DailyLog",
+      "description": "Daily spreadsheet check-in row recording body weight, weigh-in time, steps, optional manual calorie override, and subjective fatigue.",
+      "type": "object",
+      "properties": {
+        "dateIso": { "type": "string", "description": "ISO date yyyy-MM-dd matching document ID." },
+        "weekNumber": { "type": "integer", "description": "Training block week number (1..520)." },
+        "timeLabel": { "type": "string", "description": "Optional weigh-in time string (e.g. 07:30)." },
+        "weightKg": { "type": "number", "description": "Optional daily body weight in kg." },
+        "steps": { "type": "integer", "description": "Optional daily steps count." },
+        "manualKcal": { "type": "integer", "description": "Optional manual daily calorie entry when meals are not itemized." },
+        "fatigue": { "type": "integer", "description": "Optional subjective fatigue rating from 1 (fresh) to 5 (exhausted)." },
+        "notes": { "type": "string", "description": "Optional brief daily note." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["dateIso", "weekNumber", "createdAt", "updatedAt"]
+    },
+    "MealEntry": {
+      "title": "MealEntry",
+      "description": "An editable food item logged to a specific date meal slot or saved as part of the user's reusable daily meal plan template.",
+      "type": "object",
+      "properties": {
+        "dateIso": { "type": "string", "description": "ISO date yyyy-MM-dd for DAILY entries, or empty string for TEMPLATE entries." },
+        "planType": { "type": "string", "enum": ["DAILY", "TEMPLATE"] },
+        "mealSlot": { "type": "string", "enum": ["BREAKFAST", "LUNCH", "WORKOUT", "DINNER", "SNACK"] },
+        "foodId": { "type": "string", "description": "ID referencing built-in catalog or custom food." },
+        "foodName": { "type": "string", "description": "Display name of the food item." },
+        "servingGrams": { "type": "number", "description": "Portion weight in grams." },
+        "calories": { "type": "integer", "description": "Total kcal for this portion." },
+        "proteinG": { "type": "number", "description": "Protein in grams." },
+        "carbsG": { "type": "number", "description": "Carbohydrates in grams." },
+        "fatG": { "type": "number", "description": "Fat in grams." },
+        "completed": { "type": "boolean", "description": "Whether the meal item has been consumed/checked off." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "dateIso",
+        "planType",
+        "mealSlot",
+        "foodId",
+        "foodName",
+        "servingGrams",
+        "calories",
+        "proteinG",
+        "carbsG",
+        "fatG",
+        "completed",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CustomFood": {
+      "title": "CustomFood",
+      "description": "User-authored food item added to their personal searchable food database.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string", "enum": ["PROTEIN", "CARBS", "FATS", "DAIRY", "PRODUCE", "SUPPLEMENTS", "MEAL"] },
+        "servingSizeG": { "type": "number" },
+        "servingLabel": { "type": "string" },
+        "caloriesPerServing": { "type": "integer" },
+        "proteinPerServing": { "type": "number" },
+        "carbsPerServing": { "type": "number" },
+        "fatPerServing": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "name",
+        "category",
+        "servingSizeG",
+        "servingLabel",
+        "caloriesPerServing",
+        "proteinPerServing",
+        "carbsPerServing",
+        "fatPerServing",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WorkoutTemplate": {
+      "title": "WorkoutTemplate",
+      "description": "Reusable custom workout routine containing target exercises, sets, reps, and weights.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "focusTag": { "type": "string" },
+        "exercises": { "type": "array", "description": "Bounded list (max 30) of planned exercise maps." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["name", "focusTag", "exercises", "createdAt", "updatedAt"]
+    },
+    "WorkoutSession": {
+      "title": "WorkoutSession",
+      "description": "Completed strength training session capturing total volume lifted and per-exercise sets for PR milestones.",
+      "type": "object",
+      "properties": {
+        "dateIso": { "type": "string" },
+        "templateName": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "totalVolumeKg": { "type": "number" },
+        "completedSets": { "type": "integer" },
+        "fatigueRating": { "type": "integer" },
+        "exercises": { "type": "array", "description": "Bounded list (max 30) of performed exercise logs with sets." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "dateIso",
+        "templateName",
+        "durationMinutes",
+        "totalVolumeKg",
+        "completedSets",
+        "fatigueRating",
+        "exercises",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WorkoutSplitWeek": {
+      "title": "WorkoutSplitWeek",
+      "description": "Weekly training split calendar mapping Monday through Sunday to scheduled workout routine names across multi-week blocks.",
+      "type": "object",
+      "properties": {
+        "weekNumber": { "type": "integer", "description": "Split week index (1..52)." },
+        "label": { "type": "string", "description": "Display label for the split week (e.g. Week 1)." },
+        "dayAssignments": { "type": "object", "description": "Map of weekday key (MON..SUN) to workout routine name." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["weekNumber", "label", "dayAssignments", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user metabolic profile and settings document."
+    },
+    "/users/{userId}/dailyLogs/{dateIso}": {
+      "schema": { "$ref": "#/entities/DailyLog" },
+      "description": "Daily body weight, steps, calorie, and fatigue check-in logs."
+    },
+    "/users/{userId}/mealEntries/{entryId}": {
+      "schema": { "$ref": "#/entities/MealEntry" },
+      "description": "Daily logged meal items and reusable meal plan template entries."
+    },
+    "/users/{userId}/customFoods/{foodId}": {
+      "schema": { "$ref": "#/entities/CustomFood" },
+      "description": "User-created custom foods for the searchable food database."
+    },
+    "/users/{userId}/workoutTemplates/{templateId}": {
+      "schema": { "$ref": "#/entities/WorkoutTemplate" },
+      "description": "Reusable custom workout templates created by the user."
+    },
+    "/users/{userId}/workoutSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/WorkoutSession" },
+      "description": "Completed workout sessions powering volume charts and PR milestones."
+    },
+    "/users/{userId}/workoutSplitWeeks/{weekId}": {
+      "schema": { "$ref": "#/entities/WorkoutSplitWeek" },
+      "description": "Multi-week Mon–Sun workout split schedules created by the user."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:description="@string/widget_ai_medium_description"
+    android:initialLayout="@layout/widget_ai_buddy_medium"
+    android:minWidth="280dp"
+    android:minHeight="40dp"
+    android:minResizeWidth="240dp"
+    android:minResizeHeight="40dp"
+    android:previewLayout="@layout/widget_ai_buddy_medium"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="5"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen"
+    tools:targetApi="s" />

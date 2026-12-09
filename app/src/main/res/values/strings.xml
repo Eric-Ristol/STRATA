@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">STRATA</string>
+
+    <!-- Home Screen Widget Labels & Descriptions -->
+    <string name="widget_compliance_label">Compliance &amp; Consistency</string>
+    <string name="widget_compliance_description">Track your 7-day compliance score, habit pillars, and daily adherence matrix.</string>
+
+    <string name="widget_macros_label">Calories &amp; Macros</string>
+    <string name="widget_macros_description">View daily calorie progress, remaining budget, and protein, carbs, and fat bars.</string>
+
+    <string name="widget_dashboard_label">STRATA Dashboard</string>
+    <string name="widget_dashboard_description">Full dashboard brief with calories, macros, weight, 7-day consistency graph, and quick log actions.</string>
+
+    <string name="widget_quick_actions_label">Quick Log Shortcuts</string>
+    <string name="widget_quick_actions_description">Compact shortcut bar to jump straight to logging weight, meals, or workouts.</string>
+
+    <string name="widget_ai_small_label">AI Buddy (Small 2×1)</string>
+    <string name="widget_ai_small_description">Compact 2×1 shortcut to chat with your STRATA AI Buddy coach.</string>
+
+    <string name="widget_ai_medium_label">AI Buddy Bar (Medium 5×1)</string>
+    <string name="widget_ai_medium_description">Wide 5×1 AI Buddy command bar with quick actions for Coach Chat, Insights, Diet Plan, and Workout Plan.</string>
+</resources>

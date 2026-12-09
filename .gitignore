@@ -1,0 +1,42 @@
+# Gradle & Kotlin build caches
+*.iml
+.gradle
+.kotlin
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE & OS files
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# Local environment & signing credentials
+/local.properties
+local.properties
+.env
+.env.*
+!.env.example
+debug.keystore
+debug.keystore.base64
+*.keystore
+*.jks
+
+# Live Firebase project configuration (copy from config-templates/ locally)
+app/google-services.json
+app/src/main/res/values/firebase_applet_config.xml
+firebase.json
+
+# AI Studio workspace & build outputs
+.aistudio/
+.build-outputs/
+public/assets/aistudio/
+src/assets/images/
+*.apk
+*.aab
+*-debug.log

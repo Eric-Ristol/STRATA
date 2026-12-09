@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">STRATA</string>
+
+    <!-- Etiquetes i descripcions dels ginys -->
+    <string name="widget_compliance_label">Compliment i constància</string>
+    <string name="widget_compliance_description">Consulta la teva puntuació de compliment de 7 dies, hàbits i matriu diària.</string>
+
+    <string name="widget_macros_label">Calories i macros</string>
+    <string name="widget_macros_description">Visualitza les calories diàries, el marge restant i les barres de proteïnes, carbohidrats i greixos.</string>
+
+    <string name="widget_dashboard_label">Tauler de STRATA</string>
+    <string name="widget_dashboard_description">Resum complet amb calories, macros, pes, constància setmanal i accessos ràpids.</string>
+
+    <string name="widget_quick_actions_label">Accessos ràpids de registre</string>
+    <string name="widget_quick_actions_description">Barra compacta per registrar pes, àpats o entrenaments a l\'instant.</string>
+
+    <string name="widget_ai_small_label">AI Buddy (Petit 2×1)</string>
+    <string name="widget_ai_small_description">Accés compacte 2×1 per xatejar amb el teu entrenador AI Buddy de STRATA.</string>
+
+    <string name="widget_ai_medium_label">Barra AI Buddy (Mitjana 5×1)</string>
+    <string name="widget_ai_medium_description">Barra 5×1 d\'AI Buddy amb accessos directes a xat, anàlisi, pla de dieta i pla d\'entrenament.</string>
+</resources>

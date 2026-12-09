@@ -1,0 +1,6 @@
+{
+  "name": "STRATA",
+  "description": "Personal fitness tracker for body weight averages, Mifflin-St Jeor metabolic targets, editable meal plans with a searchable food database, strength workouts, interactive progress graphs, and daily compliance synced via Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

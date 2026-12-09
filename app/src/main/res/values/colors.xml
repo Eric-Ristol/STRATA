@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- IronMetric Adaptive Widget Palette (Light) -->
+    <color name="widget_surface">#FFFFFFFF</color>
+    <color name="widget_surface_sheen">#FFF4FBF9</color>
+    <color name="widget_ai_sheen">#FFE8FBF6</color>
+    <color name="widget_surface_high">#FFEDF3F1</color>
+    <color name="widget_outline">#FFE1E9E7</color>
+    <color name="widget_outline_bright">#FFCBDAD6</color>
+    <color name="widget_text_primary">#FF0E171D</color>
+    <color name="widget_text_secondary">#FF4C5D68</color>
+    <color name="widget_primary">#FF0B8A76</color>
+    <color name="widget_secondary">#FF1D6CE0</color>
+    <color name="widget_tertiary">#FFD97706</color>
+    <color name="widget_primary_border">#520B8A76</color>
+    <color name="widget_secondary_border">#521D6CE0</color>
+    <color name="widget_tertiary_border">#52D97706</color>
+    <color name="widget_primary_container">#FFCFF7EE</color>
+    <color name="widget_on_primary_container">#FF043B32</color>
+    <color name="widget_secondary_container">#FFDCEBFF</color>
+    <color name="widget_on_secondary_container">#FF092A5E</color>
+    <color name="widget_tertiary_container">#FFFEF3C7</color>
+    <color name="widget_on_tertiary_container">#FF522A00</color>
+    <color name="widget_track">#FFE7EEEC</color>
+    <color name="widget_protein">#FF2563EB</color>
+    <color name="widget_carbs">#FFD97706</color>
+    <color name="widget_fat">#FFE11D48</color>
+    <color name="widget_compliance_good">#FF059669</color>
+</resources>

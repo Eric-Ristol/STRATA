@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">STRATA</string>
+
+    <!-- Etiquetas y descripciones de widgets -->
+    <string name="widget_compliance_label">Cumplimiento y constancia</string>
+    <string name="widget_compliance_description">Consulta tu puntuación de cumplimiento de 7 días, hábitos y matriz diaria.</string>
+
+    <string name="widget_macros_label">Calorías y macros</string>
+    <string name="widget_macros_description">Visualiza tus calorías diarias, margen restante y barras de proteínas, carbohidratos y grasas.</string>
+
+    <string name="widget_dashboard_label">Panel de STRATA</string>
+    <string name="widget_dashboard_description">Resumen completo con calorías, macros, peso, constancia semanal y accesos rápidos.</string>
+
+    <string name="widget_quick_actions_label">Accesos rápidos de registro</string>
+    <string name="widget_quick_actions_description">Barra compacta para registrar peso, comidas o entrenamientos al instante.</string>
+
+    <string name="widget_ai_small_label">AI Buddy (Pequeño 2×1)</string>
+    <string name="widget_ai_small_description">Acceso compacto 2×1 para chatear con tu entrenador AI Buddy de STRATA.</string>
+
+    <string name="widget_ai_medium_label">Barra AI Buddy (Mediana 5×1)</string>
+    <string name="widget_ai_medium_description">Barra 5×1 de AI Buddy con accesos directos a chat, análisis, plan de dieta y plan de entrenamiento.</string>
+</resources>
